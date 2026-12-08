@@ -15,23 +15,35 @@ App to track blood glucose readings. Built with React, Node/Express and PostgreS
 9. Reports page
 10. Final README + Docker + github
 
-## How to run backend
+## Backend
 
 ```bash
 cd server
 npm install
 npm run db:setup
+npm run db:seed
 npm run dev
 ```
 
-Server: http://localhost:5000
+## Frontend
 
-### Auth
+```bash
+cd client
+npm install
+npm run dev
+```
 
-- POST /api/auth/signup
-- POST /api/auth/login
-- GET /api/auth/me (needs token)
+Open http://localhost:5173
 
-Password is stored using bcrypt.
+### Demo login
 
-Next step: readings API
+- email: demo@sweety.app
+- password: Demo1234!
+
+### API
+
+- Auth: /api/auth/signup, /api/auth/login, /api/auth/me
+- Readings: /api/readings
+- Reports: /api/reports?date=YYYY-MM-DD
+
+Next step: reports page

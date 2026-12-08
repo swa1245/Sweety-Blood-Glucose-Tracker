@@ -5,11 +5,211 @@
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  background: #f5f5f5;
+  background: #f4f6f5;
   color: #222;
 }
 
-#root {
+a {
+  color: #0b6b58;
+}
+
+.app {
   min-height: 100vh;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 20px;
+  color: #0b6b58;
+}
+
+.top nav {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.top nav a {
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
   padding: 20px;
+}
+
+.auth-box {
+  max-width: 380px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.auth-box h1 {
+  margin: 0 0 4px;
+  color: #0b6b58;
+}
+
+.sub {
+  color: #666;
+  margin-top: 0;
+}
+
+.hint {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+}
+
+.switch {
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  margin-top: 14px;
+  background: #0b6b58;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.secondary {
+  background: #eee;
+  color: #333;
+  width: auto;
+  margin-top: 0;
+  padding: 8px 12px;
+}
+
+button.linkish {
+  width: auto;
+  background: none;
+  color: #0b6b58;
+  padding: 0 6px;
+  margin: 0;
+}
+
+button.linkish.danger {
+  color: #b42318;
+}
+
+.error {
+  background: #fdecea;
+  color: #b42318;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.page h2 {
+  margin-bottom: 4px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.form {
+  max-width: 420px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.row button {
+  width: auto;
+  min-width: 90px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.table th,
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.table th {
+  background: #fafafa;
+}
+
+.actions {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.empty {
+  background: #fff;
+  border: 1px dashed #ccc;
+  padding: 24px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .top {
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
 }
